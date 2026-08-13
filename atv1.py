@@ -17,7 +17,7 @@ elif operacao == "/":
         resultado = num1 / num2
     else:
         resultado = "Erro: divisão por zero."
-else
+else:
     resultado = "Operação inválida."
 
 print("Resultado:", resultado)
